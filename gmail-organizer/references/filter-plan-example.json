@@ -1,0 +1,31 @@
+{
+  "filters": [
+    {"label": "Personal", "from": ["mum@example.com", "dad@example.com", "best.friend@example.com"]},
+
+    {"label": "Money", "subject": ["invoice", "receipt", "factuur", "payment", "refund", "statement"],
+     "words": "-from:(mum@example.com OR dad@example.com OR best.friend@example.com)"},
+    {"label": "Money", "from": ["mybank.example", "creditcard.example"]},
+
+    {"label": "Online Orders", "from": ["orders@shop.example", "store.example", "marketplace.example"],
+     "subject": ["order", "shipped", "delivery", "return"]},
+
+    {"label": "Flights & Stays", "from": ["airline.example", "hotels.example", "trainco.example"]},
+    {"label": "Government & Health", "from": ["taxoffice.example", "townhall.example", "clinic.example"]},
+    {"label": "Home & Housing", "from": ["landlord.example", "energy.example", "internet.example"]},
+    {"label": "Insurance & Pension", "from": ["insurer.example", "pensionfund.example"]},
+    {"label": "Appointments", "subject": ["appointment", "afspraak", "reminder: your visit"]},
+
+    {"label": "Work/Old job - Company A", "from": ["company-a.example", "client-of-company-a.example"]},
+
+    {"label": "Marketing", "from": ["news@shop.example", "newsletter@brand.example", "mailer.example"]},
+
+    {"label": "Job search/Job alerts", "from": ["jobalerts@jobsite.example", "alerts@otherjobsite.example"],
+     "skip_inbox": true, "mark_read": true},
+    {"label": "Job search/Applies",
+     "subject": ["thank you for applying", "thanks for applying", "bedankt voor je sollicitatie", "application received"],
+     "skip_inbox": true},
+    {"label": "Job search/Interviews",
+     "words": "(interview OR \"phone screen\" OR gesprek) (job OR position OR vacancy OR vacature OR sollicitatie) -from:(mum@example.com OR dad@example.com OR best.friend@example.com)",
+     "not_words": ["thank you for applying", "bedankt voor je sollicitatie"]}
+  ]
+}
